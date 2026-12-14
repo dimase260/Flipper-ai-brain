@@ -57,3 +57,6 @@ secrets/
 
 # Crash logs
 crash-reports/
+
+# secrets (local only)
+flippy-secrets-setup.sh
